@@ -13,7 +13,8 @@
   <div id="root"></div>
 
   <script type="module">
-    import { exportToSvg } from "https://esm.sh/@excalidraw/excalidraw?bundle";
+    // The esm.sh bundle requests a sanitize-url module that returns 404.
+    import { exportToSvg } from "https://cdn.jsdelivr.net/npm/@excalidraw/excalidraw@0.18.1/+esm";
 
     window.renderDiagram = async function(jsonData) {
       try {
